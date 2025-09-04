@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galaxy Café Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="main-title">Galaxy Café Dashboard</h1>
+    <button id="change-title-btn">Update Dashboard Title</button>
+  </header>
+
+  <main>
+    <section id="part1">
+      <h2>Part 1: Membership Access</h2>
+      <label for="age-input">Enter your age: </label>
+      <input type="number" id="age-input" placeholder="e.g. 20">
+      <button id="check-age-btn">Check Access</button>
+      <p id="conditional-output"></p>
+    </section>
+
+    <section id="part2">
+      <h2>Part 2: Special Orders</h2>
+      <button id="greet-btn">Show Daily Special</button>
+      <p id="greet-output"></p>
+    </section>
+
+    <section id="part3">
+      <h2>Part 3: Menu Items</h2>
+      <ul id="loop-list"></ul>
+    </section>
+
+    <section id="part4">
+      <h2>Part 4: Live Announcements</h2>
+      <p id="dom-text">Welcome to Galaxy Café!</p>
+      <button id="dom-btn">Post Announcement</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
